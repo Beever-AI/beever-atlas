@@ -24,6 +24,7 @@
   <a href="https://beever.ai"><img src="https://img.shields.io/badge/BUILT_BY-BEEVER.AI-15404E?style=for-the-badge&labelColor=4A4A4A" alt="Built by Beever.ai" /></a>
   <a href="https://google.github.io/adk-docs/"><img src="https://img.shields.io/badge/BUILT_WITH-Google_ADK-FF6F00?style=for-the-badge&labelColor=4A4A4A" alt="Built with Google ADK" /></a>
   <a href="https://glama.ai/mcp/servers/Beever-AI/beever-atlas"><img src="https://img.shields.io/badge/MCP-Listed_on_Glama-A855F7?style=for-the-badge&labelColor=4A4A4A" alt="MCP server on Glama" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-beever-ai-beever-atlas-9943d1cc"><img src="https://mcp-index.tensorblock.co/v1/servers/github-beever-ai-beever-atlas-9943d1cc/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
